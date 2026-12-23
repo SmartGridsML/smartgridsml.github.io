@@ -10,8 +10,8 @@ https://smartgridsml.github.io/
 
 ## About Me
 
-I am a Software Engineer / Machine Learning Engineer with experience at
-IBM and Northrop Grumman, and a background in building end-to-end ML systems.
+I am a Software Engineer / Machine Learning Engineer with a background in
+building end-to-end ML systems.
 
 My work focuses on:
 - ML system design
