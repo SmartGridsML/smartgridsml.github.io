@@ -6,7 +6,7 @@ The site showcases selected projects where I designed and built
 production-grade machine learning systems, APIs, and data pipelines.
 
 Live site:
-https://smartgridsml.github.io/portfolio/
+https://smartgridsml.github.io/
 
 ## About Me
 
